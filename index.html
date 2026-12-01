@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NARISA WEAR — Everyday, Elegantly</title>
+  <meta name="description" content="Koleksi loose pants NARISA WEAR untuk gaya sehari-hari yang elegan.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <header class="masthead">
+    <a class="logo" href="#home">NARISA<span>WEAR</span></a>
+    <nav class="menu">
+      <a href="#collection">Collection</a>
+      <a href="#warna">Colors</a>
+      <a href="#cara-pesan">How to Order</a>
+      <a href="#about">About</a>
+    </nav>
+    <a class="cart-link" href="#keranjang">Keranjang <span id="cart-count">0</span></a>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">Effortless style, every day</p>
+        <h1>Elegance in <em>every move.</em></h1>
+        <p class="intro">
+          Temukan kenyamanan dalam setiap langkah. Loose pants yang simpel,
+          versatile, dan elegan untuk menemani harimu.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-light" href="#collection">Discover Collection</a>
+          <a class="text-link" href="#warna">Lihat semua warna</a>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="images/hero-narisa.png" alt="Model mengenakan loose pants NARISA WEAR">
+      </figure>
+    </section>
+
+    <!-- PRODUK -->
+    <section class="collection" id="collection">
+      <div class="product">
+        <figure class="product-media">
+          <img src="images/coklat-mahogany.jpeg" alt="Loose pants NARISA WEAR warna Coklat Mahogany" id="product-image">
+        </figure>
+
+        <div class="product-info">
+          <p class="eyebrow">NARISA WEAR Essentials</p>
+          <h2>Everyday Loose Pants</h2>
+          <p class="price">Rp79.999</p>
+          <p class="product-desc">One essential piece. Endless ways to wear.</p>
+
+          <div class="option-group">
+            <p class="option-label">Pilih warna: <strong id="color-label">Coklat Mahogany</strong></p>
+            <div class="color-options">
+              <button type="button" class="color-dot active" data-color="Coklat Mahogany" data-image="images/coklat-mahogany.jpeg" aria-label="Coklat Mahogany" style="--swatch:#76513D"></button>
+              <button type="button" class="color-dot" data-color="Cream" data-image="images/cream.jpeg" aria-label="Cream" style="--swatch:#E9DDC9"></button>
+              <button type="button" class="color-dot" data-color="Denim Blue" data-image="images/denim-blue.jpeg" aria-label="Denim Blue" style="--swatch:#536D85"></button>
+              <button type="button" class="color-dot" data-color="Grey" data-image="images/grey.jpeg" aria-label="Grey" style="--swatch:#929292"></button>
+              <button type="button" class="color-dot" data-color="Hitam" data-image="images/hitam.jpeg" aria-label="Hitam" style="--swatch:#292725"></button>
+              <button type="button" class="color-dot" data-color="Ivory" data-image="images/ivory.jpeg" aria-label="Ivory" style="--swatch:#F0E8D8"></button>
+              <button type="button" class="color-dot" data-color="Putih" data-image="images/putih.jpeg" aria-label="Putih" style="--swatch:#F8F7F2"></button>
+              <button type="button" class="color-dot" data-color="Soft Coffee" data-image="images/soft-coffe.jpeg" aria-label="Soft Coffee" style="--swatch:#B8A18A"></button>
+              <button type="button" class="color-dot" data-color="Soft Grey" data-image="images/soft-grey.jpeg" aria-label="Soft Grey" style="--swatch:#A5A5A5"></button>
+            </div>
+          </div>
+
+          <div class="option-group">
+            <label class="option-label" for="size">Pilih ukuran</label>
+            <select id="size">
+              <option value="">Pilih ukuran</option>
+              <option value="M">M</option>
+              <option value="L">L</option>
+              <option value="XL">XL</option>
+            </select>
+          </div>
+
+          <div class="actions">
+            <button type="button" class="btn btn-dark btn-block" id="order-button">Pesan via WhatsApp</button>
+            <button type="button" class="btn btn-outline btn-block" id="add-cart">Tambah ke Keranjang</button>
+            <a class="btn btn-outline btn-block" href="https://vt.tiktok.com/ZSbPTfrEE/?page=Mall" target="_blank" rel="noopener noreferrer">Lihat Toko NarisaWear ↗</a>
+          </div>
+          <p class="notice" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERI WARNA (slider) -->
+    <section class="lookbook" id="warna">
+      <div class="section-head">
+        <p class="eyebrow">Our Colors</p>
+        <h2>Find your perfect shade</h2>
+        <p>Geser untuk melihat setiap warna, lalu pilih warna favoritmu.</p>
+      </div>
+
+      <div class="slider" data-slider>
+        <div class="slides">
+          <figure class="slide color-item" data-color="Coklat Mahogany">
+            <img src="images/coklat-mahogany.jpeg" alt="Celana warna coklat mahogany">
+            <figcaption>
+              <h3>Mahogany</h3>
+              <button type="button" class="pick-color">Pilih warna ini</button>
+            </figcaption>
+          </figure>
+          <figure class="slide color-item" data-color="Cream">
+            <img src="images/cream.jpeg" alt="Celana warna cream">
+            <figcaption>
+              <h3>Cream</h3>
+              <button type="button" class="pick-color">Pilih warna ini</button>
+            </figcaption>
+          </figure>
+          <figure class="slide color-item" data-color="Denim Blue">
+            <img src="images/denim-blue.jpeg" alt="Celana warna denim blue">
+            <figcaption>
+              <h3>Denim Blue</h3>
+              <button type="button" class="pick-color">Pilih warna ini</button>
+            </figcaption>
+          </figure>
+          <figure class="slide color-item" data-color="Grey">
+            <img src="images/grey.jpeg" alt="Celana warna grey">
+            <figcaption>
+              <h3>Grey</h3>
+              <button type="button" class="pick-color">Pilih warna ini</button>
+            </figcaption>
+          </figure>
+          <figure class="slide color-item" data-color="Hitam">
+            <img src="images/hitam.jpeg" alt="Celana warna hitam">
+            <figcaption>
+              <h3>Black</h3>
+              <button type="button" class="pick-color">Pilih warna ini</button>
+            </figcaption>
+          </figure>
+          <figure class="slide color-item" data-color="Ivory">
+            <img src="images/ivory.jpeg" alt="Celana warna ivory">
+            <figcaption>
+              <h3>Ivory</h3>
+              <button type="button" class="pick-color">Pilih warna ini</button>
+            </figcaption>
+          </figure>
+          <figure class="slide color-item" data-color="Putih">
+            <img src="images/putih.jpeg" alt="Celana warna putih">
+            <figcaption>
+              <h3>Putih</h3>
+              <button type="button" class="pick-color">Pilih warna ini</button>
+            </figcaption>
+          </figure>
+          <figure class="slide color-item" data-color="Soft Coffee">
+            <img src="images/soft-coffe.jpeg" alt="Celana warna soft coffee">
+            <figcaption>
+              <h3>Soft Coffee</h3>
+              <button type="button" class="pick-color">Pilih warna ini</button>
+            </figcaption>
+          </figure>
+          <figure class="slide color-item" data-color="Soft Grey">
+            <img src="images/soft-grey.jpeg" alt="Celana warna soft grey">
+            <figcaption>
+              <h3>Soft Grey</h3>
+              <button type="button" class="pick-color">Pilih warna ini</button>
+            </figcaption>
+          </figure>
+        </div>
+        <div class="slider-controls">
+          <button type="button" class="slider-prev" aria-label="Warna sebelumnya">&#8249;</button>
+          <div class="slider-dots"></div>
+          <button type="button" class="slider-next" aria-label="Warna berikutnya">&#8250;</button>
+        </div>
+        <p class="slider-count"></p>
+      </div>
+    </section>
+
+    <!-- KERANJANG (CRUD) -->
+    <section class="cart-section" id="keranjang">
+      <div class="section-head">
+        <p class="eyebrow">Your Cart</p>
+        <h2>Keranjang Belanja</h2>
+        <p class="form-intro">Tambahkan beberapa warna atau ukuran sekaligus, lalu kirim dalam satu pesan.</p>
+      </div>
+
+      <p class="cart-empty" id="cart-empty">Keranjang masih kosong. Pilih warna dan ukuran di atas, lalu klik "Tambah ke Keranjang".</p>
+      <ul class="cart-list" id="cart-list"></ul>
+
+      <div class="cart-footer" id="cart-footer" hidden>
+        <p class="cart-total">Total <strong id="cart-total">Rp0</strong></p>
+        <button type="button" class="btn btn-dark" id="cart-checkout">Checkout via WhatsApp ↗</button>
+        <button type="button" class="link-button" id="cart-clear">Kosongkan keranjang</button>
+      </div>
+    </section>
+
+    <!-- FORM PEMESANAN (validasi) -->
+    <section class="order-form-section" id="form-pesan">
+      <div class="section-head">
+        <p class="eyebrow">Order Form</p>
+        <h2>Isi data pesanan</h2>
+        <p class="form-intro">Isi data di bawah. Setelah valid, pesananmu langsung terkirim ke WhatsApp kami.</p>
+      </div>
+
+      <form class="order-form" id="order-form" novalidate>
+        <div class="field">
+          <label for="f-nama">Nama lengkap</label>
+          <input id="f-nama" name="nama" type="text" autocomplete="name" placeholder="Contoh: Nurul Aisyah">
+          <small class="field-error" id="e-nama"></small>
+        </div>
+
+        <div class="field">
+          <label for="f-wa">Nomor WhatsApp</label>
+          <input id="f-wa" name="wa" type="tel" inputmode="numeric" autocomplete="tel" placeholder="08xxxxxxxxxx">
+          <small class="field-error" id="e-wa"></small>
+        </div>
+
+        <div class="field">
+          <label for="f-kota">Kota</label>
+          <input id="f-kota" name="kota" type="text" autocomplete="address-level2" placeholder="Contoh: Surabaya">
+          <small class="field-error" id="e-kota"></small>
+        </div>
+
+        <div class="field">
+          <label for="f-warna">Warna</label>
+          <select id="f-warna" name="warna">
+            <option value="">Pilih warna</option>
+            <option>Coklat Mahogany</option>
+            <option>Cream</option>
+            <option>Denim Blue</option>
+            <option>Grey</option>
+            <option>Hitam</option>
+            <option>Ivory</option>
+            <option>Putih</option>
+            <option>Soft Coffee</option>
+            <option>Soft Grey</option>
+          </select>
+          <small class="field-error" id="e-warna"></small>
+        </div>
+
+        <div class="field">
+          <label for="f-ukuran">Ukuran</label>
+          <select id="f-ukuran" name="ukuran">
+            <option value="">Pilih ukuran</option>
+            <option>M</option>
+            <option>L</option>
+            <option>XL</option>
+          </select>
+          <small class="field-error" id="e-ukuran"></small>
+        </div>
+
+        <div class="field">
+          <label for="f-jumlah">Jumlah</label>
+          <input id="f-jumlah" name="jumlah" type="number" min="1" max="20" value="1">
+          <small class="field-error" id="e-jumlah"></small>
+        </div>
+
+        <div class="field full">
+          <button type="submit" class="btn btn-dark form-submit">Kirim Pesanan via WhatsApp ↗</button>
+          <p class="form-status" id="form-status" role="status"></p>
+        </div>
+      </form>
+    </section>
+
+    <!-- CARA MEMESAN -->
+    <section class="how-to-order" id="cara-pesan">
+      <div class="section-head">
+        <p class="eyebrow">How to Order</p>
+        <h2>Cara memesan</h2>
+        <p class="how-intro">Pesan lewat WhatsApp dalam 4 langkah mudah.</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <span class="step-number">1</span>
+          <h3>Pilih warna</h3>
+          <p>Pilih warna favoritmu dari 9 pilihan. Foto produk ikut berganti.</p>
+        </div>
+        <div class="step">
+          <span class="step-number">2</span>
+          <h3>Pilih ukuran</h3>
+          <p>Tentukan ukuran M, L, atau XL yang paling pas untukmu.</p>
+        </div>
+        <div class="step">
+          <span class="step-number">3</span>
+          <h3>Klik pesan</h3>
+          <p>Tekan tombol Pesan via WhatsApp. Pilihanmu sudah terisi otomatis di pesan.</p>
+        </div>
+        <div class="step">
+          <span class="step-number">4</span>
+          <h3>Kirim &amp; konfirmasi</h3>
+          <p>Kirim pesannya, lalu kami konfirmasi stok dan detail pesananmu.</p>
+        </div>
+      </div>
+
+      <p class="how-note">Ketersediaan stok dikonfirmasi langsung oleh penjual lewat WhatsApp.</p>
+    </section>
+
+    <!-- TENTANG KAMI -->
+    <section class="about" id="about">
+      <figure class="about-media">
+        <img src="images/logo-narisawear.jpeg" alt="Logo NARISA WEAR">
+      </figure>
+      <div class="about-text">
+        <p class="eyebrow">A Little About Us</p>
+        <h2>Less, but better.</h2>
+        <p>NARISA WEAR menghadirkan gaya sederhana yang nyaman dipakai dan mudah dipadukan untuk berbagai momen.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- SOSIAL -->
+  <section class="social-section">
+    <p class="eyebrow">Connect with us</p>
+    <h2>Let's stay connected.</h2>
+    <p class="social-description">Follow NARISA WEAR for everyday inspiration.</p>
+    <div class="social-links">
+      <a href="https://www.instagram.com/narisawear.id/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+      <a href="https://www.tiktok.com/@narisawear" target="_blank" rel="noopener noreferrer">TikTok ↗</a>
+      <a href="https://wa.me/6287745105747?text=Halo%20NARISA%20WEAR%2C%20aku%20mau%20pesan%20celananya.%20Boleh%20minta%20info%20produk%2C%20warna%2C%20ukuran%2C%20dan%20stok%3F" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h2>NARISA WEAR</h2>
+        <p class="footer-tagline">Timeless style, everyday comfort</p>
+        <p>NARISA WEAR hadir untuk menemani setiap langkahmu, dengan koleksi celana wanita yang nyaman, stylish, dan mudah dipadukan untuk berbagai momen.</p>
+      </div>
+
+      <div class="footer-column">
+        <h3>Quick Links</h3>
+        <a href="#home">Home</a>
+        <a href="#collection">Shop</a>
+        <a href="#cara-pesan">Cara Pesan</a>
+        <a href="#about">About</a>
+        <a href="#warna">Our Colors</a>
+      </div>
+
+      <div class="footer-column">
+        <h3>Customer Service</h3>
+        <a href="https://wa.me/6287745105747" target="_blank" rel="noopener noreferrer">Hubungi kami via WhatsApp</a>
+        <a href="https://www.instagram.com/narisawear.id/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://vt.tiktok.com/ZSbPTfrEE/?page=Mall" target="_blank" rel="noopener noreferrer">TikTok Shop</a>
+        <p>Indonesia</p>
+      </div>
+    </div>
+
+    <p class="footer-thanks">Thank you</p>
+
+    <div class="footer-bottom">
+      <span>© 2026 NARISA WEAR. All rights reserved.</span>
+    </div>
+  </footer>
+
+</body>
+</html>
