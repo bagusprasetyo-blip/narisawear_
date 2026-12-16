@@ -1427,3 +1427,34 @@ select option {
   color: var(--camel-light);
   border-color: var(--camel-light);
 }
+
+/* ---------- Info nomor WhatsApp (teks biasa, bisa disalin) ---------- */
+.wa-number,
+.wa-info {
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+.wa-info,
+.wa-info:hover {
+  cursor: text;
+}
+
+.wa-info .wa-number {
+  font-weight: 500;
+}
+
+.btn-dark.wa-info:hover {
+  background: var(--paper);
+  border-color: var(--paper);
+  color: var(--ink);
+}
+
+.social-links .wa-number {
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--camel-light);
+  color: var(--paper);
+}
