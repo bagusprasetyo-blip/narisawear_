@@ -1427,30 +1427,3 @@ select option {
   color: var(--camel-light);
   border-color: var(--camel-light);
 }
-
-/* ---------- Keterangan nomor WhatsApp resmi (teks biasa, bisa disalin) ---------- */
-.wa-official {
-  margin-top: 14px;
-  font-size: 12px;
-  letter-spacing: 0.5px;
-  text-align: center;
-  color: var(--taupe);
-}
-
-.wa-official .wa-number {
-  color: inherit;
-  font-weight: 500;
-}
-
-.wa-number {
-  user-select: text;
-  -webkit-user-select: text;
-}
-
-.social-section .wa-official {
-  margin-top: 26px;
-}
-
-.site-footer .wa-number {
-  color: var(--paper);
-}
