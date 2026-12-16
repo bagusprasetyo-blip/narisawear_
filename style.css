@@ -1427,3 +1427,22 @@ select option {
   color: var(--camel-light);
   border-color: var(--camel-light);
 }
+
+/* ---------- Nomor WhatsApp (teks biasa, bisa diseleksi & disalin) ---------- */
+.social-wa-contact {
+  margin-top: 28px;
+  font-size: 14px;
+  letter-spacing: 1px;
+  color: #bfb3a4;
+  -webkit-user-select: text;
+  user-select: text;
+}
+
+.social-wa-number {
+  color: var(--paper);
+  font-size: 16px;
+  letter-spacing: 2px;
+  white-space: nowrap;
+  -webkit-user-select: all;
+  user-select: all;
+}
