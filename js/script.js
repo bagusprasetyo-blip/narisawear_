@@ -1,6 +1,6 @@
 /* NARISA WEAR — katalog, galeri, keranjang (CRUD), form pemesanan */
 
-const WHATSAPP_NUMBER = "6287745105747";
+const WHATSAPP_DISPLAY = "0877-4510-5747"; // hanya untuk ditampilkan, bukan link
 const PRODUCT_PRICE = 79999;
 const MAX_QTY = 20;
 const CART_KEY = "narisa-cart";
@@ -11,7 +11,6 @@ const colorLabel = document.getElementById("color-label");
 const colorButtons = document.querySelectorAll(".color-dot");
 const productImage = document.getElementById("product-image");
 const sizeSelect = document.getElementById("size");
-const orderButton = document.getElementById("order-button");
 const addCartButton = document.getElementById("add-cart");
 const productNotice = document.querySelector(".product-info .notice");
 
@@ -36,29 +35,9 @@ colorButtons.forEach((button) => {
   });
 });
 
-// ---------- Pesan langsung (satu produk) ----------
+// ---------- Notifikasi produk ----------
 function showProductNotice(text) {
   if (productNotice) productNotice.textContent = text;
-}
-
-if (orderButton) {
-  orderButton.addEventListener("click", () => {
-    const selectedSize = sizeSelect.value;
-    if (!selectedSize) {
-      showProductNotice("Pilih ukuran dulu ya, lalu klik tombol pesan.");
-      sizeSelect.focus();
-      return;
-    }
-    showProductNotice("");
-    const message =
-      "Halo NARISA WEAR! Saya ingin memesan:\n\n" +
-      "Produk: " + PRODUCT_NAME + "\n" +
-      "Warna: " + selectedColor + "\n" +
-      "Ukuran: " + selectedSize + "\n" +
-      "Harga: " + rupiah(PRODUCT_PRICE) + "\n\n" +
-      "Apakah stoknya masih tersedia?";
-    window.open("https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(message), "_blank", "noopener");
-  });
 }
 
 // ---------- Keranjang (CRUD: create, read, update, delete) ----------
@@ -182,21 +161,6 @@ function renderCart() {
   if (cartFooter) cartFooter.hidden = cart.length === 0;
 }
 
-function cartMessage() {
-  const lines = cart.map((item, i) =>
-    (i + 1) + ". " + PRODUCT_NAME + " — Warna: " + item.color +
-    ", Ukuran: " + item.size + ", Jumlah: " + item.qty +
-    " (" + rupiah(PRODUCT_PRICE * item.qty) + ")"
-  );
-  const total = cart.reduce((sum, item) => sum + PRODUCT_PRICE * item.qty, 0);
-  return "Halo NARISA WEAR! Saya ingin memesan:\n\n" + lines.join("\n") +
-    "\n\nTotal: " + rupiah(total) + "\n\nApakah stoknya masih tersedia?";
-}
-
-function openWhatsApp(message) {
-  window.open("https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(message), "_blank", "noopener");
-}
-
 if (addCartButton) {
   addCartButton.addEventListener("click", () => {
     const size = sizeSelect.value;
@@ -207,14 +171,6 @@ if (addCartButton) {
     }
     showProductNotice("");
     addToCart(selectedColor, size);
-  });
-}
-
-const cartCheckout = document.getElementById("cart-checkout");
-if (cartCheckout) {
-  cartCheckout.addEventListener("click", () => {
-    if (cart.length === 0) return;
-    openWhatsApp(cartMessage());
   });
 }
 
@@ -305,22 +261,9 @@ if (orderForm) {
       return;
     }
 
-    const v = (key) => document.getElementById(RULES[key].el).value.trim();
-    const jumlah = Number(v("jumlah"));
-    const message =
-      "Halo NARISA WEAR! Saya ingin memesan:\n\n" +
-      "Nama: " + v("nama") + "\n" +
-      "No. WhatsApp: " + v("wa") + "\n" +
-      "Kota: " + v("kota") + "\n\n" +
-      "Produk: " + PRODUCT_NAME + "\n" +
-      "Warna: " + v("warna") + "\n" +
-      "Ukuran: " + v("ukuran") + "\n" +
-      "Jumlah: " + jumlah + "\n" +
-      "Total: " + rupiah(PRODUCT_PRICE * jumlah) + "\n\n" +
-      "Apakah stoknya masih tersedia?";
-
-    status.textContent = "Pesananmu sudah dibuka di WhatsApp.";
-    openWhatsApp(message);
+    status.textContent =
+      "Data pesananmu sudah lengkap. Silakan hubungi WhatsApp kami di " +
+      WHATSAPP_DISPLAY + " untuk melanjutkan pesanan.";
   });
 }
 
